@@ -38,7 +38,20 @@
         top: -280px !important;
         left: -250px !important;
     }
+
+
+    .blur-circle--top-left {
+        top: -280px;
+        left: -250px;
+    }
 }
+
+/* موضع الدائرة الثانية: الجانب الأيمن (مع إزاحة خفيفة للخارج حتى لا تقطع المحتوى) */
+.blur-circle--right {
+    top: 42%;
+    right: -220px;
+}
+
 
 
 
