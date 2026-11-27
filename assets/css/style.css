@@ -3,7 +3,7 @@
     color: #272D38;
 }
 
-/* لون مخصص للضرورة لأن #8EADD5 غير موجود في ألوان Bootstrap الافتراضية */
+
 .btn-soft-blue {
     background-color: #8EADD5;
     border-color: #8EADD5;
@@ -14,48 +14,55 @@
 .btn-soft-blue:focus,
 .btn-soft-blue:active {
     background-color: #799bc8;
-    /* درجة أغمق قليلاً عند التحويم أو الضغط */
     border-color: #799bc8;
     color: #ffffff;
 }
 
-/* للضرورة: محاكاة التدرج الضبابي للدائرة في أعلى اليسار */
-.hero-circle {
+.bg-circle {
+    background: radial-gradient(circle,
+            rgba(54, 125, 218, 0.39) 0%,
+            rgba(119, 159, 211, 0.466) 45%,
+            rgba(142, 173, 213, 0) 70%);
+    filter: blur(80px);
+}
+
+.bg-circle--top-left {
     width: 449px;
     height: 449px;
-    top: -180px !important;
-    left: -180px !important;
-    background: radial-gradient(circle,
-            rgba(142, 173, 213, 0.35) 0%,
-            rgba(142, 173, 213, 0.15) 45%,
-            rgba(142, 173, 213, 0) 70%);
+    top: -207px;
+    left: -201px;
+}
+
+.bg-circle--right {
+    width: 110px;
+    height: 220px;
+    top: 275%;
+    right: 0;
+    border-top-left-radius: 110px;
+    border-bottom-left-radius: 220px;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
 }
 
 @media (min-width: 992px) {
-    .hero-circle {
-        width: 850px;
-        height: 850px;
-        top: -280px !important;
-        left: -250px !important;
+    .bg-circle--top-left {
+        width: 650px;
+        height: 650px;
+        top: -240px;
+        left: -220px;
     }
 
-
-    .blur-circle--top-left {
-        top: -280px;
-        left: -250px;
+    .bg-circle--right {
+        width: 325px;
+        height: 650px;
+        top: 150%;
+        right: 0;
+        border-top-left-radius: 650px;
+        border-bottom-left-radius: 650px;
     }
 }
 
-/* موضع الدائرة الثانية: الجانب الأيمن (مع إزاحة خفيفة للخارج حتى لا تقطع المحتوى) */
-.blur-circle--right {
-    top: 42%;
-    right: -220px;
-}
 
-
-
-
-/* للضرورة: تناسق ارتفاع شعارات الشركات في الموبايل والديسكتوب */
 .company-logo {
     height: 20px;
     width: auto;
@@ -77,8 +84,6 @@
 }
 
 
-
-/* للضرورة: ضبط حجم الصور الدائرية ومؤشرات التنقل الدائرية في قسم التقييمات */
 .testimonial-avatar {
     width: 110px;
     height: 110px;
