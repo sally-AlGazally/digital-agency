@@ -21,8 +21,8 @@
 
 /* للضرورة: محاكاة التدرج الضبابي للدائرة في أعلى اليسار */
 .hero-circle {
-    width: 550px;
-    height: 550px;
+    width: 449px;
+    height: 449px;
     top: -180px !important;
     left: -180px !important;
     background: radial-gradient(circle,
@@ -37,5 +37,28 @@
         height: 850px;
         top: -280px !important;
         left: -250px !important;
+    }
+}
+
+
+
+/* للضرورة: تناسق ارتفاع شعارات الشركات في الموبايل والديسكتوب */
+.company-logo {
+    height: 20px;
+    width: auto;
+    object-fit: contain;
+}
+
+.company-logo--zoom {
+    height: 8px;
+}
+
+@media (min-width: 992px) {
+    .company-logo {
+        height: 30px;
+    }
+
+    .company-logo--zoom {
+        height: 18px;
     }
 }
