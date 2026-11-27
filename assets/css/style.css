@@ -75,3 +75,26 @@
         height: 18px;
     }
 }
+
+
+
+/* للضرورة: ضبط حجم الصور الدائرية ومؤشرات التنقل الدائرية في قسم التقييمات */
+.testimonial-avatar {
+    width: 110px;
+    height: 110px;
+    object-fit: cover;
+}
+
+.testimonial-indicators [data-bs-target] {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    border: 2px solid #8EADD5;
+    background-color: transparent;
+    opacity: 1;
+    margin: 0 5px;
+}
+
+.testimonial-indicators .active {
+    background-color: #8EADD5;
+}
