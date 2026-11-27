@@ -1,0 +1,41 @@
+* {
+    font-family: 'Inter', sans-serif;
+    color: #272D38;
+}
+
+/* لون مخصص للضرورة لأن #8EADD5 غير موجود في ألوان Bootstrap الافتراضية */
+.btn-soft-blue {
+    background-color: #8EADD5;
+    border-color: #8EADD5;
+    color: #ffffff;
+}
+
+.btn-soft-blue:hover,
+.btn-soft-blue:focus,
+.btn-soft-blue:active {
+    background-color: #799bc8;
+    /* درجة أغمق قليلاً عند التحويم أو الضغط */
+    border-color: #799bc8;
+    color: #ffffff;
+}
+
+/* للضرورة: محاكاة التدرج الضبابي للدائرة في أعلى اليسار */
+.hero-circle {
+    width: 550px;
+    height: 550px;
+    top: -180px !important;
+    left: -180px !important;
+    background: radial-gradient(circle,
+            rgba(142, 173, 213, 0.35) 0%,
+            rgba(142, 173, 213, 0.15) 45%,
+            rgba(142, 173, 213, 0) 70%);
+}
+
+@media (min-width: 992px) {
+    .hero-circle {
+        width: 850px;
+        height: 850px;
+        top: -280px !important;
+        left: -250px !important;
+    }
+}
